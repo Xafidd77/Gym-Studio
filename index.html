@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Training Studio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="container desktop-menu">
+            <a href="#home" class="logo">TRAINING <span>STUDIO</span></a>
+
+            <ul class="menus-link">
+                <li><a class="active" href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#classes">Classes</a></li>
+                <li><a href="#schedule">Schedules</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a class="signup" href="#contact">Sign Up</a></li>
+            </ul>
+        </nav>
+
+        <div class="hamburger">
+            <i class="menu-icon" data-visible="true">☰</i>
+            <i class="close-icon" data-visible="false">×</i>
+        </div>
+
+        <nav class="mobile-menu" data-visible="false">
+            <div class="navigation">
+                <a href="#home" class="logo">TRAINING <span>STUDIO</span></a>
+                <ul class="menus-link">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#classes">Classes</a></li>
+                    <li><a href="#schedule">Schedules</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a class="signup" href="#contact">Sign Up</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <video autoplay muted loop playsinline class="hero-video">
+            <source src="https://templatemo.com/templates/templatemo_548_training_studio/assets/images/gym-video.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h6>WORK HARDER, GET STRONGER</h6>
+            <h1>EASY WITH OUR <span>GYM</span></h1>
+            <a href="#about" class="btn">BECOME A MEMBER</a>
+        </div>
+    </section>
+
+    <!-- About / Programs -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="section-heading">
+                <h2>CHOOSE <span>PROGRAM</span></h2>
+                <div class="line"></div>
+                <p>Training Studio is a place where you can build strength, improve your health and reach your fitness goals.</p>
+            </div>
+
+            <div class="program-grid">
+                <div class="program-box">
+                    <div class="program-icon">♧</div>
+                    <div>
+                        <h3>Basic Fitness</h3>
+                        <p>Build a strong foundation with simple exercises and a balanced training routine.</p>
+                        <a href="#classes">DISCOVER MORE</a>
+                    </div>
+                </div>
+
+                <div class="program-box">
+                    <div class="program-icon">⌁</div>
+                    <div>
+                        <h3>Advanced Muscle Course</h3>
+                        <p>Improve your strength with focused workouts and progressive training sessions.</p>
+                        <a href="#classes">DISCOVER MORE</a>
+                    </div>
+                </div>
+
+                <div class="program-box">
+                    <div class="program-icon">♧</div>
+                    <div>
+                        <h3>New Gym Training</h3>
+                        <p>Start your fitness journey with guided exercises and supportive trainers.</p>
+                        <a href="#classes">DISCOVER MORE</a>
+                    </div>
+                </div>
+
+                <div class="program-box">
+                    <div class="program-icon">⌁</div>
+                    <div>
+                        <h3>Yoga Training</h3>
+                        <p>Develop flexibility, balance and focus through regular yoga practice.</p>
+                        <a href="#classes">DISCOVER MORE</a>
+                    </div>
+                </div>
+
+                <div class="program-box">
+                    <div class="program-icon">♧</div>
+                    <div>
+                        <h3>Basic Muscle Course</h3>
+                        <p>Learn the essential movements that help you train safely and effectively.</p>
+                        <a href="#classes">DISCOVER MORE</a>
+                    </div>
+                </div>
+
+                <div class="program-box">
+                    <div class="program-icon">⌁</div>
+                    <div>
+                        <h3>Body Building Course</h3>
+                        <p>Follow a structured program designed to support muscle growth and strength.</p>
+                        <a href="#classes">DISCOVER MORE</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to action -->
+    <section class="call-to-action">
+        <div class="container">
+            <h2>DON'T <span>THINK</span>, BEGIN <span>TODAY</span>!</h2>
+            <p>Take the first step toward a stronger and healthier you. Join our training studio today.</p>
+            <a href="#contact" class="btn">BECOME A MEMBER</a>
+        </div>
+    </section>
+
+    <!-- Classes -->
+    <section class="section" id="classes">
+        <div class="container">
+            <div class="section-heading">
+                <h2>OUR <span>CLASSES</span></h2>
+                <div class="line"></div>
+                <p>Choose a class that matches your goals and start building a better version of yourself.</p>
+            </div>
+
+            <div class="classes-layout">
+                <div class="class-list">
+                    <a href="#class-detail" class="class-item active" data-class="0"> <span>▣</span> First Training Class</a>
+                    <a href="#class-detail" class="class-item" data-class="1"> <span>▣</span> Second Training Class</a>
+                    <a href="#class-detail" class="class-item" data-class="2"> <span>▣</span> Third Training Class</a>
+                    <a href="#class-detail" class="class-item" data-class="3"> <span>▣</span> Fourth Training Class</a>
+                    <a href="#contact" class="view-all">View All Schedules</a>
+                </div>
+
+                <div class="class-detail" id="class-detail">
+                    <img id="class-image" src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1100&q=85" alt="Fitness training">
+                    <h3 id="class-title">First Training Class</h3>
+                    <p id="class-description">Improve your fitness with a balanced workout that focuses on strength, movement and good training habits. Our training sessions help you work toward your personal goals.</p>
+                    <a href="#contact" class="btn">VIEW SCHEDULE</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schedule -->
+    <section class="schedule-section" id="schedule">
+        <div class="container">
+            <div class="section-heading light">
+                <h2>CLASSES <span>SCHEDULE</span></h2>
+                <div class="line"></div>
+                <p>Check the weekly timetable and find a training session that works for you.</p>
+            </div>
+
+            <div class="schedule-days">
+                <button class="day active" data-day="0">Monday</button>
+                <button class="day" data-day="1">Tuesday</button>
+                <button class="day" data-day="2">Wednesday</button>
+                <button class="day" data-day="3">Thursday</button>
+                <button class="day" data-day="4">Friday</button>
+            </div>
+
+            <div class="table-wrap">
+                <table>
+                    <tr>
+                        <td>Fitness Class</td>
+                        <td>10:00AM - 11:30AM</td>
+                        <td>John Smith</td>
+                    </tr>
+                    <tr>
+                        <td>Muscle Training</td>
+                        <td>12:00PM - 1:30PM</td>
+                        <td>Michael Lee</td>
+                    </tr>
+                    <tr>
+                        <td>Body Building</td>
+                        <td>2:00PM - 3:30PM</td>
+                        <td>David Brown</td>
+                    </tr>
+                    <tr>
+                        <td>Yoga Training</td>
+                        <td>4:00PM - 5:30PM</td>
+                        <td>Sarah Wilson</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers -->
+    <section class="section trainers-section">
+        <div class="container">
+            <div class="section-heading">
+                <h2>EXPERT <span>TRAINERS</span></h2>
+                <div class="line"></div>
+                <p>Meet the people who will guide and motivate you throughout your fitness journey.</p>
+            </div>
+
+            <div class="trainer-grid">
+                <div class="trainer-box">
+                    <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?auto=format&fit=crop&w=800&q=85" alt="Fitness trainer">
+                    <p class="trainer-role">Strength Trainer</p>
+                    <h3>John Smith</h3>
+                    <p>Helping members improve strength, fitness and confidence through focused training.</p>
+                    <div class="social-links"><a href="#">f</a><a href="#">X</a><a href="#">in</a></div>
+                </div>
+
+                <div class="trainer-box">
+                    <img src="https://images.unsplash.com/photo-1549476464-37392f717541?auto=format&fit=crop&w=800&q=85" alt="Fitness trainer">
+                    <p class="trainer-role">Muscle Trainer</p>
+                    <h3>Michael Lee</h3>
+                    <p>Supporting members with structured workouts and practical fitness guidance.</p>
+                    <div class="social-links"><a href="#">f</a><a href="#">X</a><a href="#">in</a></div>
+                </div>
+
+                <div class="trainer-box">
+                    <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=85" alt="Fitness trainer">
+                    <p class="trainer-role">Power Trainer</p>
+                    <h3>David Brown</h3>
+                    <p>Creating training sessions that help members build strength and stay consistent.</p>
+                    <div class="social-links"><a href="#">f</a><a href="#">X</a><a href="#">in</a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact-section" id="contact">
+        <div class="contact-map">
+            <iframe
+                src="https://www.openstreetmap.org/export/embed.html?bbox=45.28%2C2.00%2C45.38%2C2.08&layer=mapnik&marker=2.0469%2C45.3182"
+                title="Map showing Mogadishu, Somalia"
+                loading="lazy">
+            </iframe>
+        </div>
+        <div class="contact-form-area">
+            <form class="contact-form">
+                <h2>CONTACT <span>US</span></h2>
+                <input type="text" placeholder="Your Name*" required>
+                <input type="email" placeholder="Your Email*" required>
+                <textarea rows="5" placeholder="Message"></textarea>
+                <button type="submit" class="btn">SEND MESSAGE</button>
+                <p class="form-message"></p>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>Copyright &copy; 2026 Training Studio</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu
+        const hamburger = document.querySelector('.hamburger');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        const menuIcon = document.querySelector('.menu-icon');
+        const closeIcon = document.querySelector('.close-icon');
+
+        hamburger.addEventListener('click', function () {
+            const isVisible = mobileMenu.getAttribute('data-visible');
+
+            if (isVisible === "false") {
+                mobileMenu.setAttribute('data-visible', "true");
+                menuIcon.setAttribute('data-visible', "false");
+                closeIcon.setAttribute('data-visible', "true");
+            } else {
+                mobileMenu.setAttribute('data-visible', "false");
+                menuIcon.setAttribute('data-visible', "true");
+                closeIcon.setAttribute('data-visible', "false");
+            }
+        });
+
+        // Close mobile menu after selecting a link
+        const mobileLinks = document.querySelectorAll('.mobile-menu a');
+        mobileLinks.forEach(function (link) {
+            link.addEventListener('click', function () {
+                mobileMenu.setAttribute('data-visible', "false");
+                menuIcon.setAttribute('data-visible', "true");
+                closeIcon.setAttribute('data-visible', "false");
+            });
+        });
+
+        // Change class details
+        const classItems = document.querySelectorAll('.class-item');
+        const classTitle = document.querySelector('#class-title');
+        const classDescription = document.querySelector('#class-description');
+        const classImage = document.querySelector('#class-image');
+
+        const classData = [
+            {
+                title: "First Training Class",
+                description: "Improve your fitness with a balanced workout that focuses on strength, movement and good training habits. Our training sessions help you work toward your personal goals.",
+                image: "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=1100&q=85"
+            },
+            {
+                title: "Second Training Class",
+                description: "Build strength and develop your muscles with guided exercises. This class is suitable for members who want to improve their overall strength.",
+                image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1100&q=85"
+            },
+            {
+                title: "Third Training Class",
+                description: "Improve your energy and endurance with an active workout. Follow a steady routine and keep progressing toward your fitness goals.",
+                image: "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1100&q=85"
+            },
+            {
+                title: "Fourth Training Class",
+                description: "Focus on balance, flexibility and movement with a training session designed to support your health and well-being.",
+                image: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=1100&q=85"
+            }
+        ];
+
+        classItems.forEach(function (item) {
+            item.addEventListener('click', function () {
+                const selectedClass = item.getAttribute('data-class');
+
+                classItems.forEach(function (classItem) {
+                    classItem.classList.remove('active');
+                });
+
+                item.classList.add('active');
+                classTitle.textContent = classData[selectedClass].title;
+                classDescription.textContent = classData[selectedClass].description;
+                classImage.src = classData[selectedClass].image;
+            });
+        });
+
+        // Schedule day selection
+        const dayButtons = document.querySelectorAll('.day');
+
+        dayButtons.forEach(function (button) {
+            button.addEventListener('click', function () {
+                dayButtons.forEach(function (day) {
+                    day.classList.remove('active');
+                });
+                button.classList.add('active');
+            });
+        });
+
+        // Contact form message
+        const contactForm = document.querySelector('.contact-form');
+        const formMessage = document.querySelector('.form-message');
+
+        contactForm.addEventListener('submit', function (event) {
+            event.preventDefault();
+            formMessage.textContent = "Thank you! Your message has been received.";
+            contactForm.reset();
+        });
+    </script>
+
+</body>
+</html>
